@@ -13,7 +13,7 @@ import java.util.Scanner;
  * To add a new rule, just add a new if statement or function to the loop. 
  * The class PasswordValidator is highly cohesive, doing only one thing; Password validation and has low coupling as it doesn't reference anyother
  * classes in its function. 
- * 
+ * This is a test
  * @author elizabethdancy
  * @modified Ajay Prashad
  * @date 2026-01-21
